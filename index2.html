@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>JS async</h1>
+        <script>
+            async function add(a,b) {
+                let rsp = await a+b;
+                return display(rsp)
+            }
+            function display(a){document.write(a);}
+            add(5,25)
+        </script>
+    </body>
+</html>

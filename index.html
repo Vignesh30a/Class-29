@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>JSON Conversion</h1>
+        <p  id="e"></p>
+        <script>
+            var Obj = {name:"Vignesh", Age:13};
+            var JSONObj = JSON.stringify(Obj);
+            var JSObj = JSON.parse(JSONObj);
+            document.getElementById("e").innerHTML= JSObj.name;
+        </script>
+    </body>
+</html>

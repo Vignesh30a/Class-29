@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>JS Promise</h1>
+        <script>
+            display = (a) => document.write(a);
+            sum = (a,b) => display(a+b);
+            let pr = new Promise(function(res,rej){
+                let x = 5;
+                if (x == 0){
+                    res("OK");
+                }
+                else{
+                    rej("error");
+                }
+            });
+            pr.then(
+                function(value){sum(5,5);},
+                function(error){sum(error);}
+            );
+        </script>
+    </body>
+</html>
